@@ -395,6 +395,32 @@ em{font-style:italic;color:var(--acc)}
   .statement-text .w{opacity:1}
   .intro{display:none!important}
 }
+
+/* studio del marchio OrisLine */
+.ols{padding:0 var(--gut)}
+.ols-step{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,2fr);gap:clamp(24px,4vw,70px);padding:clamp(40px,5vw,70px) 0;border-top:1px solid var(--line)}
+.ols-step h4{font-weight:400;font-size:clamp(1.3rem,2vw,1.8rem);line-height:1.2;margin:10px 0 0;letter-spacing:-.01em}
+.ols-pd{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,2vw,24px)}
+.ols-pd figure{margin:0;background:#fff;border-radius:18px;aspect-ratio:16/9;display:flex;align-items:center;padding:0 12%;position:relative}
+.ols-pd figure img{width:100%;height:auto;display:block}
+.ols-pd figcaption{position:absolute;left:20px;top:16px}
+.ols-old{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:22px}
+.ols-old b,.ols-kw b,.ols-sym b{display:block;font-weight:500;font-size:1rem;margin-bottom:6px}
+.ols-old p,.ols-kw p,.ols-sym p{margin:0;font-size:.92rem;line-height:1.5;color:var(--mut)}
+.ols-kw{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.ols-kw>div{background:var(--bg);padding:clamp(18px,2vw,28px);display:grid;grid-template-columns:1fr auto;gap:6px 16px;align-content:start}
+.ols-kw svg{width:54px;height:54px;grid-row:1/3;grid-column:2;color:var(--acc);overflow:visible}
+.ols-kw .label{grid-column:1/-1;margin-top:10px}
+.ols-kw path,.ols-kw circle[stroke]{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.4s var(--ease)}
+.ols-kw>div.in path,.ols-kw>div.in circle[stroke]{stroke-dashoffset:0}
+.ols-sym{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,1.6vw,20px)}
+.ols-sym figure{margin:0}
+.ols-sym .ols-tile{background:#fff;border-radius:18px;aspect-ratio:1;padding:12%;margin-bottom:16px;overflow:hidden}
+.ols-sym svg{display:block;width:100%;height:100%;overflow:visible}
+.ols-sym figure:last-child .ols-tile{background:#0C2340}
+.ols-note{grid-column:2;font-size:.85rem;color:var(--mut);margin:18px 0 0}
+.ols .roles{margin:0}
+@media (max-width:860px){.ols-step{grid-template-columns:1fr}.ols-kw{grid-template-columns:1fr 1fr}.ols-sym,.ols-old{grid-template-columns:1fr 1fr}.ols-pd{grid-template-columns:1fr}.ols-note{grid-column:1}}
 </style>
 <script>document.documentElement.classList.add('js')</script>
 </head>
@@ -971,6 +997,27 @@ em{font-style:italic;color:var(--acc)}
       </dl>
     </div>
 
+    <div class="sb-head rv"><div><span class="label acc">(Studio del marchio)</span><h3>Prima il significato, poi la forma.</h3></div></div>
+    <div class="ols">
+      <div class="ols-step">
+        <div class="rv"><span class="label acc">01 · Il punto di partenza</span><h4>Il marchio di prima.</h4></div>
+        <div class="ols-pd rv">
+          <figure><img src="assets/img/orisline-logo-prima.svg" alt="Il vecchio logo OrisLine: un fiore a quattro petali sfumati e la scritta in Myriad Pro" loading="lazy"><figcaption class="label">(Prima)</figcaption></figure>
+          <figure><img src="assets/img/orisline-logo.svg" alt="Il nuovo logo OrisLine: anello blu con la linea gialla e il nome in blu notte" loading="lazy"><figcaption class="label acc">(Dopo)</figcaption></figure>
+          <div class="ols-old"><div><b>Un fiore, non il settore</b><p>Quattro petali che non parlano di studi né di laboratori.</p></div><div><b>Sfumature ovunque</b><p>Otto colori in gradiente, difficili da stampare e ricamare.</p></div><div><b>Un carattere di serie</b><p>Myriad Pro, nessun segno disegnato su misura.</p></div><div><b>Da tenere: il giallo</b><p>Il team lo riconosce come colore di OrisLine.</p></div></div>
+        </div>
+      </div>
+      <div class="ols-step">
+        <div class="rv"><span class="label acc">02 · Sei parole</span><h4>Dalla survey del team, sei attributi. Ognuno diventa una forma.</h4></div>
+        <div class="ols-kw"><div class="rv" style="transition-delay:0.00s"><b>Semplicità</b><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M10 50 H90" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" pathLength="1"/></svg><p>Meno passaggi, meno complessità quotidiana. L'attributo più votato dal team.</p><span class="label acc">La linea</span></div><div class="rv" style="transition-delay:0.08s"><b>Competenza</b><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="38" cy="62" r="20" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" pathLength="1"/><path d="M52 48 L88 12" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" pathLength="1"/></svg><p>Conoscere a fondo studi dentistici e laboratori odontotecnici.</p><span class="label acc">Lo strumento</span></div><div class="rv" style="transition-delay:0.16s"><b>Innovazione</b><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M72 18 A36 36 0 1 0 84 34" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" pathLength="1"/><path d="M56 44 L76 24" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" pathLength="1"/></svg><p>Modernizzare il prodotto, anche con l'AI, senza diventare freddi.</p><span class="label acc">L'apertura</span></div><div class="rv" style="transition-delay:0.24s"><b>Affidabilità</b><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="38" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" pathLength="1"/></svg><p>Solidità e continuità: un riferimento stabile nel tempo.</p><span class="label acc">Il cerchio</span></div><div class="rv" style="transition-delay:0.32s"><b>Supporto al cliente</b><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M12 50 H84 M66 32 L84 50 L66 68" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" pathLength="1"/></svg><p>Da gestionale a partner, vicini nei cambiamenti.</p><span class="label acc">La direzione</span></div><div class="rv" style="transition-delay:0.40s"><b>Liberare il professionista</b><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M70 20 A36 36 0 1 0 86 50" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" pathLength="1"/><circle cx="86" cy="22" r="5" fill="currentColor"/></svg><p>Togliere peso alla gestione e restituire tempo al lavoro clinico.</p><span class="label acc">Lo spazio libero</span></div></div>
+      </div>
+      <div class="ols-step">
+        <div class="rv"><span class="label acc">03 · Tre forme, un solo segno</span><h4>Uno specchietto, una «O» e una linea.</h4><p class="roles" style="margin-top:22px"><b>AI:</b> anima il simbolo che si compone nella presentazione al cliente e porta i tracciati esatti nel brand book e nel codice. <b>Io:</b> leggo la survey, scelgo le parole, disegno il segno in Illustrator e lo correggo fino alle proporzioni finali.</p></div>
+        <div class="ols-sym"><figure class="rv" style="transition-delay:0.00s"><div class="ols-tile"><svg viewBox="-40 -40 361.23 361.23" aria-hidden="true"><g class="gd" fill="none" stroke="var(--rust)" stroke-width="1.4" stroke-dasharray="4 5"><circle cx="140.615" cy="140.615" r="140.615"/><circle cx="140.615" cy="140.615" r="81.3"/><line x1="-29.38499999999999" y1="310.615" x2="310.615" y2="-29.38499999999999"/></g><line class="dr" x1="140.615" y1="140.615" x2="262.615" y2="18.61500000000001" stroke="#307FE2" stroke-width="34" stroke-linecap="round"/><circle cx="140.615" cy="140.615" r="86" fill="#307FE2"/><path d="M141.83,281.23c76.11-.64,138.41-62.65,139.39-138.75.42-32.42-10.14-62.36-28.18-86.34l-30.83,30.83c-5.5,5.5-7.11,13.79-4.08,20.96,4.58,10.85,6.95,22.86,6.54,35.46-1.41,44.04-37.29,79.89-81.32,81.29-48.61,1.54-88.33-38.18-86.79-86.78,1.39-44.04,37.24-79.92,81.28-81.34,12.6-.41,24.61,1.96,35.46,6.55,7.17,3.03,15.46,1.42,20.97-4.09l30.82-30.82C201.11,10.15,171.18-.41,138.76.01,62.66.99.65,63.29,0,139.4-.66,218.02,63.21,281.89,141.83,281.23Z" fill="#DADDE2"/><path d="M128.04,174.08c-5.35,0-10.69-2.04-14.77-6.12-8.15-8.15-8.15-21.37,0-29.53l25.16-25.16c8.15-8.15,21.38-8.15,29.53,0,8.16,8.16,8.16,21.38,0,29.54l-25.16,25.15C138.73,172.04,133.38,174.08,128.04,174.08Z" fill="#fff"/></svg></div><span class="label acc">01</span><b>Specchietto odontoiatrico</b><p>Lo strumento che ogni dentista ha in mano: il richiamo al settore.</p></figure><figure class="rv" style="transition-delay:0.12s"><div class="ols-tile"><svg viewBox="-40 -40 361.23 361.23" aria-hidden="true"><g class="gd" fill="none" stroke="var(--rust)" stroke-width="1.4" stroke-dasharray="4 5"><circle cx="140.615" cy="140.615" r="140.615"/><circle cx="140.615" cy="140.615" r="81.3"/><line x1="-29.38499999999999" y1="310.615" x2="310.615" y2="-29.38499999999999"/></g><path d="M141.83,281.23c76.11-.64,138.41-62.65,139.39-138.75.42-32.42-10.14-62.36-28.18-86.34l-30.83,30.83c-5.5,5.5-7.11,13.79-4.08,20.96,4.58,10.85,6.95,22.86,6.54,35.46-1.41,44.04-37.29,79.89-81.32,81.29-48.61,1.54-88.33-38.18-86.79-86.78,1.39-44.04,37.24-79.92,81.28-81.34,12.6-.41,24.61,1.96,35.46,6.55,7.17,3.03,15.46,1.42,20.97-4.09l30.82-30.82C201.11,10.15,171.18-.41,138.76.01,62.66.99.65,63.29,0,139.4-.66,218.02,63.21,281.89,141.83,281.23Z" fill="#307FE2"/><path d="M128.04,174.08c-5.35,0-10.69-2.04-14.77-6.12-8.15-8.15-8.15-21.37,0-29.53l25.16-25.16c8.15-8.15,21.38-8.15,29.53,0,8.16,8.16,8.16,21.38,0,29.54l-25.16,25.15C138.73,172.04,133.38,174.08,128.04,174.08Z" fill="#C3C8CF"/></svg></div><span class="label acc">02</span><b>La lettera «O»</b><p>La «O» di Oris. È aperta: visione, e spazio restituito al professionista.</p></figure><figure class="rv" style="transition-delay:0.24s"><div class="ols-tile"><svg viewBox="-40 -40 361.23 361.23" aria-hidden="true"><g class="gd" fill="none" stroke="var(--rust)" stroke-width="1.4" stroke-dasharray="4 5"><circle cx="140.615" cy="140.615" r="140.615"/><circle cx="140.615" cy="140.615" r="81.3"/><line x1="-29.38499999999999" y1="310.615" x2="310.615" y2="-29.38499999999999"/></g><path d="M141.83,281.23c76.11-.64,138.41-62.65,139.39-138.75.42-32.42-10.14-62.36-28.18-86.34l-30.83,30.83c-5.5,5.5-7.11,13.79-4.08,20.96,4.58,10.85,6.95,22.86,6.54,35.46-1.41,44.04-37.29,79.89-81.32,81.29-48.61,1.54-88.33-38.18-86.79-86.78,1.39-44.04,37.24-79.92,81.28-81.34,12.6-.41,24.61,1.96,35.46,6.55,7.17,3.03,15.46,1.42,20.97-4.09l30.82-30.82C201.11,10.15,171.18-.41,138.76.01,62.66.99.65,63.29,0,139.4-.66,218.02,63.21,281.89,141.83,281.23Z" fill="#DADDE2"/><path d="M128.04,174.08c-5.35,0-10.69-2.04-14.77-6.12-8.15-8.15-8.15-21.37,0-29.53l25.16-25.16c8.15-8.15,21.38-8.15,29.53,0,8.16,8.16,8.16,21.38,0,29.54l-25.16,25.15C138.73,172.04,133.38,174.08,128.04,174.08Z" fill="#307FE2"/></svg></div><span class="label acc">03</span><b>La linea</b><p>La «Line» del nome, a 45°: semplicità e direzione di crescita.</p></figure><figure class="rv" style="transition-delay:0.36s"><div class="ols-tile"><svg viewBox="-40 -40 361.23 361.23" aria-hidden="true"><path d="M141.83,281.23c76.11-.64,138.41-62.65,139.39-138.75.42-32.42-10.14-62.36-28.18-86.34l-30.83,30.83c-5.5,5.5-7.11,13.79-4.08,20.96,4.58,10.85,6.95,22.86,6.54,35.46-1.41,44.04-37.29,79.89-81.32,81.29-48.61,1.54-88.33-38.18-86.79-86.78,1.39-44.04,37.24-79.92,81.28-81.34,12.6-.41,24.61,1.96,35.46,6.55,7.17,3.03,15.46,1.42,20.97-4.09l30.82-30.82C201.11,10.15,171.18-.41,138.76.01,62.66.99.65,63.29,0,139.4-.66,218.02,63.21,281.89,141.83,281.23Z" fill="#307FE2"/><path d="M128.04,174.08c-5.35,0-10.69-2.04-14.77-6.12-8.15-8.15-8.15-21.37,0-29.53l25.16-25.16c8.15-8.15,21.38-8.15,29.53,0,8.16,8.16,8.16,21.38,0,29.54l-25.16,25.15C138.73,172.04,133.38,174.08,128.04,174.08Z" fill="#F1BE48"/></svg></div><span class="label acc">04</span><b>Il simbolo</b><p>Le tre forme in un solo segno, con il giallo che il team voleva tenere.</p></figure></div>
+        <p class="ols-note">Le linee tratteggiate sono le guide di costruzione: cerchio esterno, cerchio interno e diagonale a 45°.</p>
+      </div>
+    </div>
+
     <div class="hs" data-hs>
       <div class="hs-sticky">
         <div class="sb-head"><div><span class="label acc">(Brand book)</span><h3>Dal simbolo alle icone, in 38 pagine.</h3></div></div>
@@ -984,6 +1031,21 @@ em{font-style:italic;color:var(--acc)}
           <figure class="bbp"><img src="assets/img/orisline-bb-31.webp" alt="Brand book OrisLine, pagina 31: Icone a tratto" loading="lazy"><figcaption class="label">(p. 31) Icone a tratto</figcaption></figure>
           <figure class="bbp"><img src="assets/img/orisline-bb-33.webp" alt="Brand book OrisLine, pagina 33: Il disegno al tratto" loading="lazy"><figcaption class="label">(p. 33) Il disegno al tratto</figcaption></figure>
         </div>
+      </div>
+    </div>
+
+    <div class="ab-block">
+      <div class="ab-text rv">
+        <span class="label acc">(Prima e dopo)</span>
+        <h3>Il sito, prima e adesso.</h3>
+        <p>Prima: illustrazioni flat, il fiore sfumato, tre verbi da gestionale («semplifica, ottimizza, potenzia»). Adesso: le schermate vere di OrisDent, il nuovo marchio e una frase che parla dello studio. Trascina il cursore.</p>
+      </div>
+      <div class="ab rv" style="--pos:50%">
+        <img class="ab-after" src="assets/img/orisline-sito-dopo.webp" alt="Nuova home OrisLine con il nuovo marchio e le schermate del gestionale" loading="lazy">
+        <img class="ab-before" src="assets/img/orisline-sito-prima.webp" alt="Home attuale di orisline.com con illustrazioni flat e il vecchio logo" loading="lazy">
+        <span class="ab-line"><i>↔</i></span>
+        <span class="label ab-l">Prima</span><span class="label ab-r">Adesso</span>
+        <input type="range" min="0" max="100" value="50" aria-label="Confronta il sito di prima e quello nuovo">
       </div>
     </div>
 
@@ -1013,10 +1075,10 @@ em{font-style:italic;color:var(--acc)}
     <div class="sec-head rv"><span class="label acc">Come lavoro</span><span class="label">(04)</span></div>
     <h2 class="sec-title rv">Dove lavora l'AI e dove lavoro io.</h2>
     <div class="tiles rv">
-      <div class="tile"><div class="top"><span class="label">01 · Io</span><span class="arr">→</span></div><div><h3>Ascolto e brief</h3><p>Un'intervista con chi conosce l'azienda. Capisco cosa deve dire il lavoro e a chi.</p></div></div>
-      <div class="tile"><div class="top"><span class="label">02 · AI</span><span class="arr">→</span></div><div><h3>Proposte e varianti</h3><p>L'AI genera direzioni diverse in poco tempo: composizioni, immagini, prime stesure di codice.</p></div></div>
-      <div class="tile"><div class="top"><span class="label">03 · Io</span><span class="arr">→</span></div><div><h3>Scelta e correzione</h3><p>Scarto quasi tutto. Quello che resta lo correggo finché rispetta il brand in ogni dettaglio.</p></div></div>
-      <div class="tile"><div class="top"><span class="label">04 · AI + io</span><span class="arr">→</span></div><div><h3>Regole per la volta dopo</h3><p>Le scelte diventano regole scritte che l'AI rilegge. Il materiale ripetitivo successivo parte già da lì.</p></div></div>
+      <div class="ols-tile"><div class="top"><span class="label">01 · Io</span><span class="arr">→</span></div><div><h3>Ascolto e brief</h3><p>Un'intervista con chi conosce l'azienda. Capisco cosa deve dire il lavoro e a chi.</p></div></div>
+      <div class="ols-tile"><div class="top"><span class="label">02 · AI</span><span class="arr">→</span></div><div><h3>Proposte e varianti</h3><p>L'AI genera direzioni diverse in poco tempo: composizioni, immagini, prime stesure di codice.</p></div></div>
+      <div class="ols-tile"><div class="top"><span class="label">03 · Io</span><span class="arr">→</span></div><div><h3>Scelta e correzione</h3><p>Scarto quasi tutto. Quello che resta lo correggo finché rispetta il brand in ogni dettaglio.</p></div></div>
+      <div class="ols-tile"><div class="top"><span class="label">04 · AI + io</span><span class="arr">→</span></div><div><h3>Regole per la volta dopo</h3><p>Le scelte diventano regole scritte che l'AI rilegge. Il materiale ripetitivo successivo parte già da lì.</p></div></div>
     </div>
     <div class="tools-line rv"><span class="label">Strumenti</span><span>Claude</span><span>ChatGPT</span><span>Lovable</span><span>Midjourney</span><span>Higgsfield</span><span>Magnific</span><span>Figma</span><span>Adobe</span><span>HTML e CSS</span></div>
   </section>
@@ -1192,13 +1254,16 @@ em{font-style:italic;color:var(--acc)}
   });
 
   // prima e dopo
-  const ab = $('.ab'), abIn = $('input', ab), abBefore = $('.ab-before', ab), abAfter = $('.ab-after', ab);
-  abIn.addEventListener('input', () => ab.style.setProperty('--pos', abIn.value + '%'));
-  $$('.ab-tabs button').forEach(b => b.addEventListener('click', () => {
-    $$('.ab-tabs button').forEach(x => x.classList.toggle('on', x === b));
-    abBefore.src = `assets/img/av-${b.dataset.ab}-prima.webp`;
-    abAfter.src = `assets/img/av-${b.dataset.ab}-dopo.webp`;
-  }));
+  $$('.ab-block').forEach(blk => {
+    const ab = $('.ab', blk), abIn = $('input', ab), abBefore = $('.ab-before', ab), abAfter = $('.ab-after', ab);
+    abIn.addEventListener('input', () => ab.style.setProperty('--pos', abIn.value + '%'));
+    const tabs = $$('.ab-tabs button', blk);
+    tabs.forEach(b => b.addEventListener('click', () => {
+      tabs.forEach(x => x.classList.toggle('on', x === b));
+      abBefore.src = `assets/img/av-${b.dataset.ab}-prima.webp`;
+      abAfter.src = `assets/img/av-${b.dataset.ab}-dopo.webp`;
+    }));
+  });
 
   // screenshot del processo a tutto schermo
   const lb = $('.lb'), lbImg = $('img', lb);
